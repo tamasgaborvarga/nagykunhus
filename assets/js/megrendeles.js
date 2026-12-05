@@ -173,7 +173,7 @@
       if (sikerult) kesz();
       else valaszUzenet('<strong>A másolás nem sikerült.</strong>' +
         '<p style="margin:.5rem 0 0">Jelölje ki az alábbi előnézetet, és másolja ki kézzel, ' +
-        'vagy használja a <em>Letöltés (.txt)</em> gombot.</p>');
+        'vagy használja a <strong>Letöltés (.txt)</strong> gombot.</p>');
     };
 
     /* Óra a vágólap-API-ra: ha a dokumentum nincs fókuszban, a Chrome ígérete
