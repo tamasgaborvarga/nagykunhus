@@ -24,13 +24,13 @@
   <link rel="preload" href="assets/fonts/ibm-plex-sans-400-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="assets/fonts/source-serif-4-400-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="assets/fonts/fonts.css">
-  <link rel="stylesheet" href="assets/css/style.css?v=11f7c833">
+  <link rel="stylesheet" href="assets/css/style.css?v=c79e1b30">
   <noscript><style>[data-megjelen],[data-megjelen]>*,[data-feltar],[data-feltar] img{opacity:1!important;transform:none!important;clip-path:none!important}</style></noscript>
   <script src="assets/js/main.js?v=6c88cd24" defer></script>
   <script src="assets/js/termekszuro.js?v=24204ea3" defer></script>
   <script src="assets/js/kereso.js?v=f780ba64" defer></script>
   <script src="assets/js/kosar.js?v=5553cc97" defer></script>
-  <script src="assets/js/megrendeles.js?v=c27941fe" defer></script>
+  <script src="assets/js/megrendeles.js?v=6810b643" defer></script>
   <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -301,9 +301,9 @@
           <span class="jegyzet__ikon" aria-hidden="true"><svg class="ikon" aria-hidden="true"><use href="#i-info"/></svg></span>
           <span>
             <strong>Hogyan működik?</strong>
-            Ez a lap nem webshop: nem számol összeget és nem vesz fel fizetést. Összeállítja
-            Önnek a kész megrendelő-levelet, amelyet elküld nekünk &mdash; az árajánlatot és a
-            visszaigazolást mi küldjük válaszul. A megrendelés a visszaigazolásunkkal válik
+            Ez a lap nem webshop: nem számol összeget és nem vesz fel fizetést. A listát és az
+            adatait megrendelésként küldi el nekünk &mdash; az árajánlatot és a visszaigazolást
+            mi küldjük válaszul. A megrendelés a visszaigazolásunkkal válik
             véglegessé.
           </span>
         </div>
@@ -357,6 +357,11 @@
 
         <div class="kapcsolat-racs">
           <form class="urlap" id="rendeles-urlap" novalidate>
+            <!-- Csapdamező: embernek láthatatlan, a robot kitölti (szerveres küldésnél). -->
+            <div class="csapda" aria-hidden="true">
+              <label for="weboldal">Weboldal</label>
+              <input type="text" id="weboldal" name="weboldal" tabindex="-1" autocomplete="off">
+            </div>
             <div class="mezo">
               <label for="nev">Név <span class="kotelezo" aria-hidden="true">*</span></label>
               <input type="text" id="nev" name="nev" autocomplete="name" required aria-describedby="nev-hiba">
@@ -399,9 +404,18 @@
               <p class="mezo__sugo" id="megjegyzes-sugo">Például kiszerelési vagy szállítási kérés.</p>
             </div>
 
+            <div class="turnstile-hely" id="turnstile-hely" hidden></div>
+
             <div class="gomb-sor">
               <button type="submit" class="gomb gomb--elsodleges" id="rendeles-kuldes" disabled>
-                <svg class="ikon" aria-hidden="true"><use href="#i-boritek"/></svg>Levél összeállítása
+                <svg class="ikon" aria-hidden="true"><use href="#i-boritek"/></svg><span id="rendeles-kuldes-felirat">Levél összeállítása</span>
+              </button>
+            </div>
+
+            <p class="rendeles-alternativ__cim" id="rendeles-alternativ-cim" hidden>Más módon is elküldheti:</p>
+            <div class="gomb-sor rendeles-alternativ" id="rendeles-alternativ">
+              <button type="button" class="gomb gomb--masodlagos" id="rendeles-levelezo" hidden>
+                <svg class="ikon" aria-hidden="true"><use href="#i-boritek"/></svg>Levelezőprogrammal
               </button>
               <button type="button" class="gomb gomb--masodlagos" id="rendeles-masolas" disabled>
                 <svg class="ikon" aria-hidden="true"><use href="#i-masolas"/></svg>Lista másolása
@@ -422,14 +436,30 @@
             <div class="urlap-valasz" id="rendeles-valasz" role="status" aria-live="polite" hidden></div>
           </form>
 
+          <div class="rendeles-siker" id="rendeles-siker" tabindex="-1" hidden>
+            <p class="cimke">Megrendelés elküldve</p>
+            <h3 class="rendeles-siker__cim">Megrendelését megkaptuk.</h3>
+            <p class="rendeles-siker__azon-cimke">Megrendelés-azonosító</p>
+            <p class="rendeles-siker__azon" id="siker-azonosito"></p>
+            <p id="siker-szoveg"></p>
+            <div class="gomb-sor">
+              <button type="button" class="gomb gomb--masodlagos" id="siker-letoltes">
+                <svg class="ikon" aria-hidden="true"><use href="#i-letoltes"/></svg>Összesítő letöltése (.txt)
+              </button>
+              <a class="gomb gomb--masodlagos" href="termekek.html">
+                <svg class="ikon" aria-hidden="true"><use href="#i-plusz"/></svg>Új megrendelés
+              </a>
+            </div>
+          </div>
+
           <div>
-            <h3 style="font-size:1.0625rem">A levél előnézete</h3>
-            <p class="forras" style="margin-bottom:1rem">
+            <h3 style="font-size:1.0625rem" id="elonezet-cim">A levél előnézete</h3>
+            <p class="forras" style="margin-bottom:1rem" id="elonezet-sugo">
               Ellenőrizze elküldés előtt &mdash; pontosan ez a szöveg kerül a levélbe.
             </p>
             <pre class="elonezet" id="rendeles-elonezet" hidden></pre>
 
-            <div class="jegyzet" style="margin-top:1.5rem">
+            <div class="jegyzet" style="margin-top:1.5rem" id="levelezo-jegyzet">
               <span class="jegyzet__ikon" aria-hidden="true"><svg class="ikon" aria-hidden="true"><use href="#i-figyelem"/></svg></span>
               <span>
                 <strong>Ha nem nyílik meg a levelezőprogram</strong>
