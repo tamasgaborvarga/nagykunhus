@@ -291,7 +291,7 @@
 })();
 
 /* ------------------------------------------ Horgony → lenyíló (Állásaink)
-   Ha egy hivatkozás egy <details> elemre mutat (pl. #ejszakai-raktarvezeto),
+   Ha egy hivatkozás egy <details> elemre mutat (pl. #ejszakai-raktaros),
    nyissa is ki — betöltéskor és kattintáskor egyaránt. */
 (function () {
   'use strict';
