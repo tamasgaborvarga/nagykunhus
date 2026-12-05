@@ -1914,3 +1914,9 @@ h1, h2, .cim-nagy, .hero__cim, .oldalfej h1, .termeklap__info h1,
 }
 #siker-szoveg { color: var(--tinta-2); max-width: 34rem; }
 .rendeles-siker .gomb-sor { margin-top: var(--sp-5); }
+
+/* Mobilon nincs táblázat-nézet (2026-12-05) */
+@media (max-width: 767px) {
+  .nezetvalto { display: none; }
+  #termek-tabla { display: none !important; }
+}

@@ -286,6 +286,15 @@
   if (el.rendezes) el.rendezes.addEventListener('change', szur);
   el.nezetRacs.addEventListener('click', function () { valtNezet('racs'); });
   el.nezetTabla.addEventListener('click', function () { valtNezet('tabla'); });
+
+  /* Mobilon nincs táblázat-nézet: a rács ott eleve tömör listasor, a táblázatot
+     pedig oldalra kellene görgetni. Ha szűkül az ablak, visszaváltunk rácsra. */
+  var mobilNezet = window.matchMedia ? window.matchMedia('(max-width: 767px)') : null;
+  function mobilraIgazit() { if (mobilNezet && mobilNezet.matches && nezet === 'tabla') valtNezet('racs'); }
+  if (mobilNezet) {
+    if (mobilNezet.addEventListener) mobilNezet.addEventListener('change', mobilraIgazit);
+    else if (mobilNezet.addListener) mobilNezet.addListener(mobilraIgazit);
+  }
   el.tovabb.addEventListener('click', rajzol);
 
   var torloGomb = document.getElementById('szurok-torlese');
