@@ -1920,3 +1920,6 @@ h1, h2, .cim-nagy, .hero__cim, .oldalfej h1, .termeklap__info h1,
   .nezetvalto { display: none; }
   #termek-tabla { display: none !important; }
 }
+
+/* Szó közben nem törhető (e-mail, telefonszám) */
+.egyben { white-space: nowrap; }
