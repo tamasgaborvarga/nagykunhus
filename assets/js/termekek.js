@@ -35,7 +35,8 @@
     tablaTest: document.getElementById('termek-tabla-test'),
     tovabb: document.getElementById('termek-tovabb'),
     ures: document.getElementById('termek-ures'),
-    allapot: document.getElementById('termek-allapot')
+    allapot: document.getElementById('termek-allapot'),
+    rendezes: document.getElementById('termek-rendezes')
   };
 
   if (!el.racs) return;
@@ -62,6 +63,11 @@
     });
     if (aktivCsoport) {
       szurt = szurt.filter(function (t) { return String(t.c).slice(0, 2) === aktivCsoport; });
+    }
+    /* Rendezés: alapból a terméktábla saját (cikkszám-) sorrendje; név szerint
+       magyar ábécé (localeCompare 'hu'), a szűrt halmaz másolatán. */
+    if (el.rendezes && el.rendezes.value === 'nev') {
+      szurt = szurt.slice().sort(function (a, b) { return String(a.n).localeCompare(String(b.n), 'hu'); });
     }
 
     megjelenitve = 0;
@@ -263,6 +269,7 @@
       szur();
     });
   }
+  if (el.rendezes) el.rendezes.addEventListener('change', szur);
   el.nezetRacs.addEventListener('click', function () { valtNezet('racs'); });
   el.nezetTabla.addEventListener('click', function () { valtNezet('tabla'); });
   el.tovabb.addEventListener('click', rajzol);

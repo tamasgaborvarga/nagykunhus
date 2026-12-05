@@ -24,11 +24,31 @@
   <link rel="preload" href="assets/fonts/ibm-plex-sans-400-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="assets/fonts/source-serif-4-400-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="assets/fonts/fonts.css">
-  <link rel="stylesheet" href="assets/css/style.css">
+  <link rel="stylesheet" href="assets/css/style.css?v=369b1b2d">
   <noscript><style>[data-megjelen],[data-megjelen]>*,[data-feltar],[data-feltar] img{opacity:1!important;transform:none!important;clip-path:none!important}</style></noscript>
-  <script src="assets/js/main.js" defer></script>
-  <script src="assets/js/termekszuro.js" defer></script>
-  <script src="assets/js/kereso.js" defer></script>
+  <script src="assets/js/main.js?v=6c88cd24" defer></script>
+  <script src="assets/js/termekszuro.js?v=24204ea3" defer></script>
+  <script src="assets/js/kereso.js?v=f780ba64" defer></script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Kezdőlap",
+      "item": "https://nagykunhus.hu/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Kapcsolat",
+      "item": "https://nagykunhus.hu/kapcsolat.html"
+    }
+  ]
+}
+  </script>
 </head>
 <body data-fejlec="atlatszo">
   <svg class="ikon-keszlet" aria-hidden="true" focusable="false" width="0" height="0">
@@ -367,7 +387,7 @@
           <div class="reszleg" data-megjelen>
             <h3 class="reszleg__cim">Kereskedelem és rendelés</h3>
             <div class="osztaly-racs">
-              <div class="osztaly">
+              <div class="osztaly" id="kereskedelem">
                 <h4>Kereskedelem</h4>
                 <p class="osztaly__nev">Nógrádi Attila</p>
                 <ul>

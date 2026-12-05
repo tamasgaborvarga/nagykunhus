@@ -27,6 +27,7 @@
     kuldes: document.getElementById('rendeles-kuldes'),
     masolas: document.getElementById('rendeles-masolas'),
     letoltes: document.getElementById('rendeles-letoltes'),
+    csv: document.getElementById('rendeles-csv'),
     valasz: document.getElementById('rendeles-valasz')
   };
 
@@ -73,6 +74,7 @@
     if (el.kuldes) el.kuldes.disabled = db === 0;
     if (el.masolas) el.masolas.disabled = db === 0;
     if (el.letoltes) el.letoltes.disabled = db === 0;
+    if (el.csv) el.csv.disabled = db === 0;
     elonezetFrissit();
   }
 
@@ -143,10 +145,11 @@
 
     window.location.href = mailto;
     valaszUzenet(
-      '<strong>A levél összeállt.</strong>' +
-      '<p style="margin:.5rem 0 .75rem">Ha a levelezőprogram nem nyílt meg, töltse le vagy másolja ki ' +
-      'a listát, és küldje el a <a href="mailto:' + CEL_EMAIL + '">' + CEL_EMAIL + '</a> címre. ' +
-      'A megrendelés a cég visszaigazolásával válik véglegessé.</p>');
+      '<strong>A levél elkészült, de még nincs elküldve.</strong>' +
+      '<p style="margin:.5rem 0 .75rem">Ha megnyílt a levelezőprogramja, ellenőrizze a levelet, és nyomja meg ott a Küldés gombot. ' +
+      'Ha nem nyílt meg, töltse le vagy másolja ki a listát, és küldje el a ' +
+      '<a href="mailto:' + CEL_EMAIL + '">' + CEL_EMAIL + '</a> címre. ' +
+      'A megrendelés a visszaigazolásunkkal válik véglegessé.</p>');
     el.valasz.setAttribute('tabindex', '-1');
     el.valasz.focus();
   });
@@ -173,7 +176,7 @@
       if (sikerult) kesz();
       else valaszUzenet('<strong>A másolás nem sikerült.</strong>' +
         '<p style="margin:.5rem 0 0">Jelölje ki az alábbi előnézetet, és másolja ki kézzel, ' +
-        'vagy használja a <strong>Letöltés (.txt)</strong> gombot.</p>');
+        'vagy használja a Letöltés (.txt) gombot.</p>');
     };
 
     /* Óra a vágólap-API-ra: ha a dokumentum nincs fókuszban, a Chrome ígérete
@@ -208,6 +211,30 @@
     valaszUzenet('<strong>A lista letöltve.</strong>' +
       '<p style="margin:.5rem 0 0">Csatolja egy levélhez a <a href="mailto:' + CEL_EMAIL + '">' +
       CEL_EMAIL + '</a> címre.</p>');
+  });
+
+  /* Táblázatos export (cikkszám, név, mennyiség, egység) — nagykereskedelmi
+     partnereknek, akik a saját rendszerükbe emelik át a listát. Pontosvessző
+     és UTF-8 BOM, hogy a magyar Excel ékezethelyesen, oszlopokra bontva nyissa. */
+  if (el.csv) el.csv.addEventListener('click', function () {
+    var mezo = function (v) { v = String(v == null ? '' : v); return /[";\r\n]/.test(v) ? '"' + v.replace(/"/g, '""') + '"' : v; };
+    var sorok = [['Cikkszám', 'Termék', 'Mennyiség', 'Egység']];
+    K.tetelek().forEach(function (t) {
+      sorok.push([t.c, t.n, String(t.db).replace('.', ','), t.e]);
+    });
+    var szoveg = '﻿' + sorok.map(function (s) { return s.map(mezo).join(';'); }).join('\r\n') + '\r\n';
+    var blob = new Blob([szoveg], { type: 'text/csv;charset=utf-8' });
+    var url = URL.createObjectURL(blob);
+    var a = document.createElement('a');
+    a.href = url;
+    a.download = 'nagykun-hus-megrendeles-' + new Date().toISOString().slice(0, 10) + '.csv';
+    document.body.appendChild(a);
+    a.click();
+    document.body.removeChild(a);
+    setTimeout(function () { URL.revokeObjectURL(url); }, 1000);
+    valaszUzenet('<strong>A táblázat letöltve.</strong>' +
+      '<p style="margin:.5rem 0 0">A megrendelői adatokat ez nem tartalmazza: csatolja egy levélhez a <a href="mailto:' +
+      CEL_EMAIL + '">' + CEL_EMAIL + '</a> címre, és a levélben adja meg őket.</p>');
   });
 
   /* ------------------------------------------------------------------ Indítás */

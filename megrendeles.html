@@ -24,13 +24,39 @@
   <link rel="preload" href="assets/fonts/ibm-plex-sans-400-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="assets/fonts/source-serif-4-400-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="assets/fonts/fonts.css">
-  <link rel="stylesheet" href="assets/css/style.css">
+  <link rel="stylesheet" href="assets/css/style.css?v=369b1b2d">
   <noscript><style>[data-megjelen],[data-megjelen]>*,[data-feltar],[data-feltar] img{opacity:1!important;transform:none!important;clip-path:none!important}</style></noscript>
-  <script src="assets/js/main.js" defer></script>
-  <script src="assets/js/termekszuro.js" defer></script>
-  <script src="assets/js/kereso.js" defer></script>
-  <script src="assets/js/kosar.js" defer></script>
-  <script src="assets/js/megrendeles.js" defer></script>
+  <script src="assets/js/main.js?v=6c88cd24" defer></script>
+  <script src="assets/js/termekszuro.js?v=24204ea3" defer></script>
+  <script src="assets/js/kereso.js?v=f780ba64" defer></script>
+  <script src="assets/js/kosar.js?v=5553cc97" defer></script>
+  <script src="assets/js/megrendeles.js?v=c27941fe" defer></script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Kezdőlap",
+      "item": "https://nagykunhus.hu/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Termékeink",
+      "item": "https://nagykunhus.hu/termekek.html"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "Rendelési lap",
+      "item": "https://nagykunhus.hu/megrendeles.html"
+    }
+  ]
+}
+  </script>
 </head>
 <body data-fejlec="atlatszo">
   <svg class="ikon-keszlet" aria-hidden="true" focusable="false" width="0" height="0">
@@ -382,6 +408,9 @@
               </button>
               <button type="button" class="gomb gomb--masodlagos" id="rendeles-letoltes" disabled>
                 <svg class="ikon" aria-hidden="true"><use href="#i-letoltes"/></svg>Letöltés (.txt)
+              </button>
+              <button type="button" class="gomb gomb--masodlagos" id="rendeles-csv" disabled>
+                <svg class="ikon" aria-hidden="true"><use href="#i-letoltes"/></svg>Táblázat (.csv)
               </button>
             </div>
 

@@ -24,13 +24,33 @@
   <link rel="preload" href="assets/fonts/ibm-plex-sans-400-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="assets/fonts/source-serif-4-400-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="assets/fonts/fonts.css">
-  <link rel="stylesheet" href="assets/css/style.css">
+  <link rel="stylesheet" href="assets/css/style.css?v=369b1b2d">
   <noscript><style>[data-megjelen],[data-megjelen]>*,[data-feltar],[data-feltar] img{opacity:1!important;transform:none!important;clip-path:none!important}</style></noscript>
-  <script src="assets/js/main.js" defer></script>
-  <script src="assets/js/termekszuro.js" defer></script>
-  <script src="assets/js/kereso.js" defer></script>
-  <script src="assets/js/kosar.js" defer></script>
-  <script src="assets/js/termekek.js" defer></script>
+  <script src="assets/js/main.js?v=6c88cd24" defer></script>
+  <script src="assets/js/termekszuro.js?v=24204ea3" defer></script>
+  <script src="assets/js/kereso.js?v=f780ba64" defer></script>
+  <script src="assets/js/kosar.js?v=5553cc97" defer></script>
+  <script src="assets/js/termekek.js?v=9c1d2721" defer></script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Kezdőlap",
+      "item": "https://nagykunhus.hu/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Termékeink",
+      "item": "https://nagykunhus.hu/termekek.html"
+    }
+  ]
+}
+  </script>
 </head>
 <body data-fejlec="atlatszo">
   <svg class="ikon-keszlet" aria-hidden="true" focusable="false" width="0" height="0">
@@ -294,6 +314,12 @@
             <p class="talalat" id="termek-talalat">Betöltés&hellip;</p>
             <div style="display:flex;gap:.75rem;flex-wrap:wrap;align-items:center">
               <button type="button" class="pill" id="csak-foto" aria-pressed="true">Csak fotóval (176)</button>
+              <label class="rendezes"><span class="vizualisan-rejtett">Rendezés</span>
+                <select id="termek-rendezes">
+                  <option value="cikkszam">Cikkszám szerint</option>
+                  <option value="nev">Név szerint (A–Z)</option>
+                </select>
+              </label>
               <div class="nezetvalto" role="group" aria-label="Nézetváltás">
                 <button type="button" id="nezet-racs" aria-pressed="true">Rács</button>
                 <button type="button" id="nezet-tabla" aria-pressed="false">Táblázat</button>
@@ -343,9 +369,269 @@
 
         <p class="forras" style="margin-top:2.5rem">
           A termékcsoportok a cikkszámtartományok szerinti saját rendezésünk. A terméklista
-          2026.10.02-i állapotot mutat. Ha egy tételről pontosabb adatra van
+          2026.12.05-i állapotot mutat. Ha egy tételről pontosabb adatra van
           szüksége, keressen minket a <a href="mailto:rendeles@nagykunhus.hu">rendeles@nagykunhus.hu</a> címen.
         </p>
+
+        <h2 id="adatlapok-cim" class="vizualisan-rejtett">Termékadatlapok</h2>
+        <div style="margin-top:var(--sp-6)">
+        <details class="adatlapok">
+          <summary>Mind a 176 termékadatlap, csoportonként<svg class="ikon" aria-hidden="true"><use href="#i-nyil-le"/></svg></summary>
+          <div class="adatlapok__racs">
+          <div class="adatlapok__csoport">
+            <h3>Párizsi és virsli <span>3</span></h3>
+            <ul>
+              <li><a href="termek/01001.html">Párizsi</a> <span>01001</span></li>
+              <li><a href="termek/01004.html">Virsli</a> <span>01004</span></li>
+              <li><a href="termek/01019.html">Vadvilág Kamillás Párizsi</a> <span>01019</span></li>
+            </ul>
+          </div>
+          <div class="adatlapok__csoport">
+            <h3>Felvágottak és sonkák <span>13</span></h3>
+            <ul>
+              <li><a href="termek/02001.html">Nyári csemege</a> <span>02001</span></li>
+              <li><a href="termek/02009.html">Fincsi Sümegi Sonka</a> <span>02009</span></li>
+              <li><a href="termek/02010.html">Fincsi Csülök Sonka</a> <span>02010</span></li>
+              <li><a href="termek/02011.html">Löncs hús</a> <span>02011</span></li>
+              <li><a href="termek/02013.html">Rakott nyelv</a> <span>02013</span></li>
+              <li><a href="termek/02015.html">Fincsi Prémium Sonka vf.</a> <span>02015</span></li>
+              <li><a href="termek/02018.html">Vándor felvágott</a> <span>02018</span></li>
+              <li><a href="termek/02019.html">Pizza szelet</a> <span>02019</span></li>
+              <li><a href="termek/02032.html">Vadvilág Kamillás Olasz Felvágott</a> <span>02032</span></li>
+              <li><a href="termek/02036.html">Fincsi Sümegi Sonka 100g. vg.</a> <span>02036</span></li>
+              <li><a href="termek/02037.html">Nyári csemege 100g. vg.</a> <span>02037</span></li>
+              <li><a href="termek/02038.html">Rakott nyelv 100g. vg.</a> <span>02038</span></li>
+              <li><a href="termek/02039.html">Hegyesi Löncs 100g. vg.</a> <span>02039</span></li>
+            </ul>
+          </div>
+          <div class="adatlapok__csoport">
+            <h3>Kolbászok, grill- és főzőkolbászok <span>12</span></h3>
+            <ul>
+              <li><a href="termek/03001.html">Hegyesi füstölt kolbász</a> <span>03001</span></li>
+              <li><a href="termek/03007.html">Lóhúsos kolbász</a> <span>03007</span></li>
+              <li><a href="termek/03008.html">Tepsis Páros</a> <span>03008</span></li>
+              <li><a href="termek/03009.html">Lecsó kolbász</a> <span>03009</span></li>
+              <li><a href="termek/03011.html">Fincsi Főző Kolbász</a> <span>03011</span></li>
+              <li><a href="termek/03012.html">Lángolt páros</a> <span>03012</span></li>
+              <li><a href="termek/03016.html">Sajtos páros vf.</a> <span>03016</span></li>
+              <li><a href="termek/03023.html">Vándor Páros</a> <span>03023</span></li>
+              <li><a href="termek/03024.html">Falusi Füstölt Kolbász</a> <span>03024</span></li>
+              <li><a href="termek/03038.html">Grill mix vf.</a> <span>03038</span></li>
+              <li><a href="termek/03041.html">Grillkolbász (sajtos) vf.</a> <span>03041</span></li>
+              <li><a href="termek/03074.html">Vadvilág Mézes-Kamillás Tea Kolbász</a> <span>03074</span></li>
+            </ul>
+          </div>
+          <div class="adatlapok__csoport">
+            <h3>Hurka, májas, disznósajt <span>12</span></h3>
+            <ul>
+              <li><a href="termek/04001.html">Kenőmájas</a> <span>04001</span></li>
+              <li><a href="termek/04006.html">Hurka</a> <span>04006</span></li>
+              <li><a href="termek/04008.html">Véres hurka</a> <span>04008</span></li>
+              <li><a href="termek/04010.html">Bácskai hurka</a> <span>04010</span></li>
+              <li><a href="termek/04011.html">Főtt paprikás fej</a> <span>04011</span></li>
+              <li><a href="termek/04015.html">Füstölt préselt disznósajt vf Felezett</a> <span>04015</span></li>
+              <li><a href="termek/04016.html">Füstölt préselt disznósajt vf. Darabolt</a> <span>04016</span></li>
+              <li><a href="termek/04026.html">Nagykun rizses hurka (paprika nélkül)</a> <span>04026</span></li>
+              <li><a href="termek/04029.html">Füstölt paraszt májas vf.</a> <span>04029</span></li>
+              <li><a href="termek/04036.html">Disznósajt (200g)</a> <span>04036</span></li>
+              <li><a href="termek/04037.html">Disznósajt tömlős, darabolt, vákuumfóliában</a> <span>04037</span></li>
+              <li><a href="termek/04047.html">Vadvilág Kamillás Kenőmájas</a> <span>04047</span></li>
+            </ul>
+          </div>
+          <div class="adatlapok__csoport">
+            <h3>Szalámik és vastag kolbászok <span>12</span></h3>
+            <ul>
+              <li><a href="termek/05001.html">Bocskai tea szalámi</a> <span>05001</span></li>
+              <li><a href="termek/05002.html">Bocskai paprikás szalámi</a> <span>05002</span></li>
+              <li><a href="termek/05003.html">Bocskai csípős szalámi</a> <span>05003</span></li>
+              <li><a href="termek/05006.html">Méteres paprikás vastag kolbász</a> <span>05006</span></li>
+              <li><a href="termek/05011.html">Méteres csípős paprikás vastag kolbász</a> <span>05011</span></li>
+              <li><a href="termek/05015.html">Méteres paprikás vastag kolbász (mini) 500g. vákuumfóliában</a> <span>05015</span></li>
+              <li><a href="termek/05016.html">Palotás tea szalámi</a> <span>05016</span></li>
+              <li><a href="termek/05017.html">Palotás pikáns szalámi</a> <span>05017</span></li>
+              <li><a href="termek/05018.html">Palotás boros szalámi</a> <span>05018</span></li>
+              <li><a href="termek/05023.html">Félméteres paprikás vastag kolbász</a> <span>05023</span></li>
+              <li><a href="termek/05024.html">Félméteres csípős vastag kolbász</a> <span>05024</span></li>
+              <li><a href="termek/05054.html">Bocskai tea szalámi 100g. vg.</a> <span>05054</span></li>
+            </ul>
+          </div>
+          <div class="adatlapok__csoport">
+            <h3>Szeletelt készítmények <span>4</span></h3>
+            <ul>
+              <li><a href="termek/06036.html">Méteres paprikás vastag kolbász ~1kg (szeletelt)</a> <span>06036</span></li>
+              <li><a href="termek/06037.html">Méteres csípős vastag kolbász ~1kg (szeletelt)</a> <span>06037</span></li>
+              <li><a href="termek/06064.html">Méteres paprikás vastag kolbász 100g. vg. (szeletelt)</a> <span>06064</span></li>
+              <li><a href="termek/06066.html">Méteres csípős paprikás vastag kolbász 100g. vg. (szeletelt)</a> <span>06066</span></li>
+            </ul>
+          </div>
+          <div class="adatlapok__csoport">
+            <h3>Szója- és gluténmentes készítmények <span>13</span></h3>
+            <ul>
+              <li><a href="termek/08001.html">Fincsi Párizsi (Szója- és gluténmentes)</a> <span>08001</span></li>
+              <li><a href="termek/08002.html">Fincsi Sajtos Párizsi (Szója- és gluténmentes)</a> <span>08002</span></li>
+              <li><a href="termek/08004.html">Fincsi Műbeles Virsli (Szója- és gluténmentes)</a> <span>08004</span></li>
+              <li><a href="termek/08005.html">Fincsi Emészthetőbeles Virsli (Szója- és gluténmentes)</a> <span>08005</span></li>
+              <li><a href="termek/08006.html">Fincsi Krinolin (Szója- és gluténmentes)</a> <span>08006</span></li>
+              <li><a href="termek/08007.html">Fincsi Fokhagymás Felvágott (Szója- és gluténmentes)</a> <span>08007</span></li>
+              <li><a href="termek/08008.html">Fincsi Olasz Felvágott (Szója- és gluténmentes)</a> <span>08008</span></li>
+              <li><a href="termek/08009.html">Fincsi Zala Felvágott (Szója- és gluténmentes)</a> <span>08009</span></li>
+              <li><a href="termek/08011.html">Fincsi Debreceni Kolbász (Szója- és gluténmentes)</a> <span>08011</span></li>
+              <li><a href="termek/08013.html">Fincsi Debreceni Kolbász vf. (Szója- és gluténmentes)</a> <span>08013</span></li>
+              <li><a href="termek/08023.html">Fincsi Párizsi 100g. vg. (Szója- és gluténmentes)</a> <span>08023</span></li>
+              <li><a href="termek/08024.html">Fincsi Olasz Felvágott 100g. vg.</a> <span>08024</span></li>
+              <li><a href="termek/08025.html">Fincsi Zala Felvágott 100g. vg.</a> <span>08025</span></li>
+            </ul>
+          </div>
+          <div class="adatlapok__csoport">
+            <h3>Tepertő, pörc, sertészsír <span>11</span></h3>
+            <ul>
+              <li><a href="termek/09001.html">Pörc</a> <span>09001</span></li>
+              <li><a href="termek/09002.html">Bőr nélküli tepertő</a> <span>09002</span></li>
+              <li><a href="termek/09003.html">Bőr nélküli tepertő (Dobozos)</a> <span>09003</span></li>
+              <li><a href="termek/09006.html">Sült császár szalonna</a> <span>09006</span></li>
+              <li><a href="termek/09007.html">Tepertőkrém natúr (25dkg)</a> <span>09007</span></li>
+              <li><a href="termek/09008.html">Tepertőkrém fokhagymás (25dkg)</a> <span>09008</span></li>
+              <li><a href="termek/09009.html">Tepertőkrém mustáros (25dkg)</a> <span>09009</span></li>
+              <li><a href="termek/09010.html">Sertés zsír 0/5</a> <span>09010</span></li>
+              <li><a href="termek/09011.html">Sertés zsír 1/1</a> <span>09011</span></li>
+              <li><a href="termek/09038.html">Sült toka csík</a> <span>09038</span></li>
+              <li><a href="termek/09039.html">Fűszeres sült toka csík</a> <span>09039</span></li>
+            </ul>
+          </div>
+          <div class="adatlapok__csoport">
+            <h3>Füstölt és fűszerezett szalonnák <span>15</span></h3>
+            <ul>
+              <li><a href="termek/10001.html">Sós kenyérszalonna</a> <span>10001</span></li>
+              <li><a href="termek/10003.html">Füstölt kenyérszalonna</a> <span>10003</span></li>
+              <li><a href="termek/10005.html">Erdélyi szalonna (fokhagymás)</a> <span>10005</span></li>
+              <li><a href="termek/10006.html">Erdélyi szalonna (fokhagymás) vákuumfóliában</a> <span>10006</span></li>
+              <li><a href="termek/10007.html">Kolozsvári szalonna</a> <span>10007</span></li>
+              <li><a href="termek/10008.html">Füstölt csemege szalonna</a> <span>10008</span></li>
+              <li><a href="termek/10010.html">Füstölt toka szalonna</a> <span>10010</span></li>
+              <li><a href="termek/10011.html">Füstölt főtt császárszalonna vf.</a> <span>10011</span></li>
+              <li><a href="termek/10012.html">Csécsi fokhagymás paprikás szalonna vf.</a> <span>10012</span></li>
+              <li><a href="termek/10014.html">Rakott császár vf. fokhagymás</a> <span>10014</span></li>
+              <li><a href="termek/10015.html">Rakott császár vf. dekor</a> <span>10015</span></li>
+              <li><a href="termek/10021.html">Füstölt Angol szalonna (hagyományos pácolású)</a> <span>10021</span></li>
+              <li><a href="termek/10035.html">Füstölt császárszalonna</a> <span>10035</span></li>
+              <li><a href="termek/10049.html">Erdélyi szalonna (paprikás)</a> <span>10049</span></li>
+              <li><a href="termek/10050.html">Erdélyi szalonna (paprikás) vákuumfóliában</a> <span>10050</span></li>
+            </ul>
+          </div>
+          <div class="adatlapok__csoport">
+            <h3>Füstölt és pácolt húsok <span>22</span></h3>
+            <ul>
+              <li><a href="termek/11003.html">Füstölt darabolt comb bőrös (gyorspácolt, forrón füstölt)</a> <span>11003</span></li>
+              <li><a href="termek/11006.html">Füstölt tarja (gyorspácolt, forrón füstölt)</a> <span>11006</span></li>
+              <li><a href="termek/11008.html">Füstölt főtt tarja vf. (gyorspácolt, forrón füstölt)</a> <span>11008</span></li>
+              <li><a href="termek/11009.html">Füstölt láb</a> <span>11009</span></li>
+              <li><a href="termek/11010.html">Füstölt hátsó csülök (gyorspácolt, forrón füstölt)</a> <span>11010</span></li>
+              <li><a href="termek/11013.html">Füstölt első csülök (gyorspácolt, forrón füstölt)</a> <span>11013</span></li>
+              <li><a href="termek/11014.html">Füstölt húsos csont</a> <span>11014</span></li>
+              <li><a href="termek/11015.html">Füstölt oldalas</a> <span>11015</span></li>
+              <li><a href="termek/11017.html">Füstölt bőr</a> <span>11017</span></li>
+              <li><a href="termek/11018.html">Lángolt karaj (gyorspácolt, forrón füstölt)</a> <span>11018</span></li>
+              <li><a href="termek/11020.html">Füstölt bordaporc (gyorspácolt, forrón füstölt)</a> <span>11020</span></li>
+              <li><a href="termek/11024.html">Füstölt kötözött lapocka (gyorspácolt, forrón füstölt)</a> <span>11024</span></li>
+              <li><a href="termek/11026.html">Füstölt Hegyesi Húsvéti lapocka (gyorspácolt, forrón füstölt)</a> <span>11026</span></li>
+              <li><a href="termek/11028.html">Füstölt paraszt comb (hagyományos pácolású)</a> <span>11028</span></li>
+              <li><a href="termek/11029.html">Füstölt paraszt lapocka (hagyományos pácolású)</a> <span>11029</span></li>
+              <li><a href="termek/11037.html">Füstölt hosszúláb (hagyományos pácolású)</a> <span>11037</span></li>
+              <li><a href="termek/11038.html">Füstölt fej (hagyományos pácolású)</a> <span>11038</span></li>
+              <li><a href="termek/11066.html">Füstölt szűzpecsenye (gyorspácolt, forrón füstölt)</a> <span>11066</span></li>
+              <li><a href="termek/11086.html">Füstölt kötözött bőrös karaj (gyorspácolt, forrón füstölt)</a> <span>11086</span></li>
+              <li><a href="termek/11095.html">Füstölt főtt tarja 100g. vg. (szeletelt, gyorspácolt, forrón füstölt)</a> <span>11095</span></li>
+              <li><a href="termek/11096.html">Bacon 200g. vf. (szeletelt, gyorspácolt, forrón füstölt)</a> <span>11096</span></li>
+              <li><a href="termek/11100.html">Bacon kockázott 300g. vg. (gyorspácolt, forrón füstölt)</a> <span>11100</span></li>
+            </ul>
+          </div>
+          <div class="adatlapok__csoport">
+            <h3>Nyers szalonna, háj, toka <span>5</span></h3>
+            <ul>
+              <li><a href="termek/12003.html">Zsírszalonna bőr nélkül</a> <span>12003</span></li>
+              <li><a href="termek/12006.html">Hasa szalonna</a> <span>12006</span></li>
+              <li><a href="termek/12008.html">Toka szalonna toka tetővel, szakított</a> <span>12008</span></li>
+              <li><a href="termek/12010.html">Kabátszalonna</a> <span>12010</span></li>
+              <li><a href="termek/12012.html">Formázott toka szalonna tokatető nélkül</a> <span>12012</span></li>
+            </ul>
+          </div>
+          <div class="adatlapok__csoport">
+            <h3>Belsőségek és bél <span>3</span></h3>
+            <ul>
+              <li><a href="termek/13001.html">Szív (sertés)</a> <span>13001</span></li>
+              <li><a href="termek/13003.html">Máj (sertés)</a> <span>13003</span></li>
+              <li><a href="termek/13009.html">Nyelv (sertés)</a> <span>13009</span></li>
+            </ul>
+          </div>
+          <div class="adatlapok__csoport">
+            <h3>Sertés — bontott és darabolt <span>34</span></h3>
+            <ul>
+              <li><a href="termek/14001.html">Fél sertés fej nélkül</a> <span>14001</span></li>
+              <li><a href="termek/14007.html">Bőrös fél sertés fejjel</a> <span>14007</span></li>
+              <li><a href="termek/14016.html">Tarja csontos</a> <span>14016</span></li>
+              <li><a href="termek/14017.html">Tarja csont nélkül</a> <span>14017</span></li>
+              <li><a href="termek/14019.html">Karaj egész csontos szűzpecsenyével</a> <span>14019</span></li>
+              <li><a href="termek/14020.html">Karaj csont nélkül</a> <span>14020</span></li>
+              <li><a href="termek/14021.html">Lapocka csont nélkül</a> <span>14021</span></li>
+              <li><a href="termek/14025.html">Oldalas</a> <span>14025</span></li>
+              <li><a href="termek/14026.html">Dagadó</a> <span>14026</span></li>
+              <li><a href="termek/14027.html">Apróhús 70%-os</a> <span>14027</span></li>
+              <li><a href="termek/14030.html">Szűzpecsenye</a> <span>14030</span></li>
+              <li><a href="termek/14031.html">Első csülök</a> <span>14031</span></li>
+              <li><a href="termek/14034.html">Hátsó csülök</a> <span>14034</span></li>
+              <li><a href="termek/14037.html">Láb (vegyes)</a> <span>14037</span></li>
+              <li><a href="termek/14039.html">Húsos csont</a> <span>14039</span></li>
+              <li><a href="termek/14042.html">Fej</a> <span>14042</span></li>
+              <li><a href="termek/14043.html">Farok</a> <span>14043</span></li>
+              <li><a href="termek/14045.html">Fül</a> <span>14045</span></li>
+              <li><a href="termek/14046.html">Formázott paraszt comb láb nélkül</a> <span>14046</span></li>
+              <li><a href="termek/14047.html">Formázott paraszt lapocka láb nélkül</a> <span>14047</span></li>
+              <li><a href="termek/14048.html">Formázott császár csontos</a> <span>14048</span></li>
+              <li><a href="termek/14049.html">Formázott császár csont nélkül</a> <span>14049</span></li>
+              <li><a href="termek/14050.html">Szakított császár csontos</a> <span>14050</span></li>
+              <li><a href="termek/14052.html">Bőrös comb csont nélkül</a> <span>14052</span></li>
+              <li><a href="termek/14053.html">Bőrös comb ev. lábbal</a> <span>14053</span></li>
+              <li><a href="termek/14054.html">Bőrös comb ev. láb nélkül</a> <span>14054</span></li>
+              <li><a href="termek/14055.html">Bőrös karaj csontos (egész)</a> <span>14055</span></li>
+              <li><a href="termek/14056.html">Bőrös karaj csont nélkül</a> <span>14056</span></li>
+              <li><a href="termek/14060.html">Bőrös tenisz lapocka (láb nélkül)</a> <span>14060</span></li>
+              <li><a href="termek/14070.html">Bőrös lapocka csont nélkül</a> <span>14070</span></li>
+              <li><a href="termek/14074.html">Oldalas dagadóval</a> <span>14074</span></li>
+              <li><a href="termek/14097.html">Bőrös tarja csont nélkül</a> <span>14097</span></li>
+              <li><a href="termek/14106.html">Láb (első)</a> <span>14106</span></li>
+              <li><a href="termek/14107.html">Láb (hátsó)</a> <span>14107</span></li>
+            </ul>
+          </div>
+          <div class="adatlapok__csoport">
+            <h3>Marha és borjú <span>14</span></h3>
+            <ul>
+              <li><a href="termek/15001.html">Marha növendék félben</a> <span>15001</span></li>
+              <li><a href="termek/15002.html">Marha növendék eleje</a> <span>15002</span></li>
+              <li><a href="termek/15003.html">Marha növendék hátulja</a> <span>15003</span></li>
+              <li><a href="termek/15008.html">Bélszín</a> <span>15008</span></li>
+              <li><a href="termek/15010.html">Hátszín csont nélkül</a> <span>15010</span></li>
+              <li><a href="termek/15011.html">Marha rostélyos csontos</a> <span>15011</span></li>
+              <li><a href="termek/15012.html">Marha rostélyos csont nélkül</a> <span>15012</span></li>
+              <li><a href="termek/15013.html">Marha nyak csontos</a> <span>15013</span></li>
+              <li><a href="termek/15015.html">Marha lábszár csont nélkül</a> <span>15015</span></li>
+              <li><a href="termek/15016.html">Marha oldalas</a> <span>15016</span></li>
+              <li><a href="termek/15021.html">Marha nyelv</a> <span>15021</span></li>
+              <li><a href="termek/15023.html">Marha szív</a> <span>15023</span></li>
+              <li><a href="termek/15024.html">Marha apróhús 70%</a> <span>15024</span></li>
+              <li><a href="termek/15025.html">Marha velős csont</a> <span>15025</span></li>
+            </ul>
+          </div>
+          <div class="adatlapok__csoport">
+            <h3>Fagyasztott sertés <span>3</span></h3>
+            <ul>
+              <li><a href="termek/18005.html">Fagyasztott sertés oldalas</a> <span>18005</span></li>
+              <li><a href="termek/18011.html">Fagyasztott formázott császár csn.</a> <span>18011</span></li>
+              <li><a href="termek/18081.html">Fagyasztott Sertés Darálthús 500g.</a> <span>18081</span></li>
+            </ul>
+          </div>
+          </div>
+        </details>
+        </div>
       </div>
     </section>
 
