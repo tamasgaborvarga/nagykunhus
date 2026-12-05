@@ -338,7 +338,7 @@
           '</select>'
         : '<span class="rendtermek__egyseg rendtermek__egyseg--fix">' + esc(elso) + '</span>') +
       '<button type="button" class="gomb gomb--elsodleges gomb--kicsi rendtermek__hozzaad">' +
-        '<svg class="ikon" aria-hidden="true"><use href="#i-plusz"/></svg>Listára' +
+        '<svg class="ikon" aria-hidden="true"><use href="#i-plusz"/></svg><span class="rendtermek__felirat">Listára</span>' +
       '</button>';
 
     var dbMezo = doboz.querySelector('.rendtermek__db');

@@ -646,7 +646,8 @@ body[data-menu-nyitva="igen"] { overflow: hidden; }
   color: var(--vil-1); margin-bottom: var(--sp-5);
 }
 .hero__cim span { display: block; font-weight: 400; color: rgba(248,245,240,.72); font-size: .58em; letter-spacing: -.02em; line-height: 1.12; margin-top: .35em; }
-.hero__alcim { font-size: var(--fs-lead); color: var(--vil-2); max-width: 32rem; margin-bottom: var(--sp-6); }
+.hero__cimke { margin-bottom: var(--sp-4); color: var(--arany-vil); animation: beuszik 600ms var(--ease-ki) 100ms both; }
+.hero__alcim { font-size: var(--fs-lead); color: var(--vil-2); max-width: 30rem; margin-bottom: var(--sp-6); text-wrap: pretty; }
 .hero__gombok .gomb--korvonal-vilagos { background: rgba(17,13,11,.25); }
 
 @media (max-width: 559.98px) {
@@ -883,6 +884,24 @@ body[data-menu-nyitva="igen"] { overflow: hidden; }
 .rendtermek__egyseg--fix { border-style: dashed; background: var(--csont-2); display: inline-grid; place-items: center; min-width: 3.2rem; }
 .rendtermek__hozzaad { flex: 1; min-width: 6.5rem; }
 .rendtermek__hozzaad--kesz { background: var(--barna); }
+/* Kártyán a mennyiség, az egység és a Listára mindig egy sorban marad:
+   a mezők zsugorodnak, a gomb nem törik alá. */
+.termek > .termek__rendeles { flex-wrap: nowrap; }
+.termek > .termek__rendeles .rendtermek__db { width: auto; flex: 0 1 4.5rem; min-width: 2.75rem; }
+.termek > .termek__rendeles .rendtermek__egyseg { flex: 0 1 auto; min-width: 0; max-width: 6.5rem; text-overflow: ellipsis; }
+.termek > .termek__rendeles .rendtermek__hozzaad { flex: 1 0 auto; min-width: 0; white-space: nowrap; padding-inline: var(--sp-3); }
+/* Mobilon kétoszlopos a rács, a kártya ~170 px: a gomb csak „+” ikon,
+   a „Listára” felirat a képernyőolvasónak megmarad. */
+@media (max-width: 639.98px) {
+  .termek > .termek__rendeles { gap: var(--sp-1); padding: var(--sp-2); }
+  .termek > .termek__rendeles .rendtermek__db { flex: 1 1 2.75rem; min-width: 2.5rem; padding-inline: 0; }
+  .termek > .termek__rendeles .rendtermek__egyseg { flex: 0 0 auto; min-width: 3.4rem; padding-inline: var(--sp-1); }
+  .termek > .termek__rendeles .rendtermek__hozzaad { flex: 0 0 44px; width: 44px; padding: 0; justify-content: center; }
+  .termek > .termek__rendeles .rendtermek__hozzaad .ikon { margin: 0; }
+  .termek > .termek__rendeles .rendtermek__felirat {
+    position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap;
+  }
+}
 
 /* Termékkártya-belépés a JS-sel rajzolt listán (Termékeink) — MEDIUM, lépcsőzve. */
 .termek--be { animation: beuszik var(--t-kozep) var(--ease-ki) both; animation-delay: calc(var(--i, 0) * 40ms); }
@@ -1788,6 +1807,6 @@ h1, h2, .cim-nagy, .hero__cim, .oldalfej h1, .termeklap__info h1,
 .keresopanel__cim, .kereso__felirat, .lablec__szlogen, .zaro-cta__tel, .nagy-elerhetoseg a {
   font-weight: 600;
 }
-.hero__cim { letter-spacing: -.03em; }
+.hero__cim { letter-spacing: -.03em; text-wrap: balance; }
 .cim-nagy, h1 { letter-spacing: -.025em; }
 .hero__cim span { font-weight: 500; }
