@@ -656,26 +656,29 @@ body[data-menu-nyitva="igen"] { overflow: hidden; }
   .hero__gombok .gomb { width: 100%; }
 }
 
+/* Széles nézetben sem osztott: a fotó teljes szélességű háttér, a szöveg
+   balra ül rajta, balról jobbra halványuló sötét takarással (2026-12-05). */
 @media (min-width: 900px) {
-  .hero { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); }
-  .hero__media { position: relative; grid-column: 2; grid-row: 1; inset: auto; }
-  .hero__media img { object-position: 50% 38%; }
+  .hero { min-height: min(92svh, 880px); }
+  .hero__media img { object-position: 60% 34%; }
   .hero__media::after {
     background:
-      linear-gradient(180deg, rgba(17,13,11,.66) 0%, rgba(17,13,11,.3) 9%, rgba(17,13,11,0) 20%),
-      linear-gradient(90deg, var(--fust-900) 0%, rgba(24,18,15,0) 14%);
+      linear-gradient(180deg, rgba(17,13,11,.7) 0%, rgba(17,13,11,0) 18%),
+      linear-gradient(90deg, rgba(17,13,11,.96) 0%, rgba(17,13,11,.88) 30%, rgba(17,13,11,.45) 52%, rgba(17,13,11,0) 72%),
+      linear-gradient(0deg, rgba(17,13,11,.85) 0%, rgba(17,13,11,0) 22%);
   }
-  .hero__kepalairas { top: auto; bottom: var(--sp-5); right: var(--sp-6); }
-  .hero__szoveg { grid-column: 1; grid-row: 1; align-items: center; }
+  .hero__kepalairas { top: auto; bottom: var(--sp-5); right: max(var(--sp-6), calc((100vw - var(--max)) / 2 + var(--sp-6))); }
+  .hero__szoveg { align-items: center; }
   .hero__belso {
-    max-width: none; margin: 0;
-    /* A bal szél a .hataroló belső széléhez igazodik, bármilyen szélességen. */
-    padding: calc(var(--fejlec-magas) + var(--sp-7)) clamp(2rem, 4vw, 5rem) var(--sp-8)
-             max(var(--sp-6), calc((100vw - var(--max)) / 2 + var(--sp-7)));
+    /* Ugyanaz a doboz, mint a .hataroló: a szöveg bal széle a logóhoz igazodik. */
+    max-width: var(--max); margin-inline: auto;
+    padding: calc(var(--fejlec-magas) + var(--sp-7)) var(--sp-6) var(--sp-8);
   }
+  .hero__belso > * { max-width: 36rem; }
 }
-@media (min-width: 900px) and (max-width: 1199.98px) {
-  .hero__belso { padding-left: var(--sp-6); }
+@media (min-width: 1200px) {
+  .hero__belso { padding-inline: var(--sp-7); }
+  .hero__kepalairas { right: max(var(--sp-7), calc((100vw - var(--max)) / 2 + var(--sp-7))); }
 }
 
 /* Heró-belépés — filmes, lassú, egy irányba:
