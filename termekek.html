@@ -24,13 +24,13 @@
   <link rel="preload" href="assets/fonts/ibm-plex-sans-400-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="assets/fonts/source-serif-4-400-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="assets/fonts/fonts.css">
-  <link rel="stylesheet" href="assets/css/style.css?v=369b1b2d">
+  <link rel="stylesheet" href="assets/css/style.css?v=11f7c833">
   <noscript><style>[data-megjelen],[data-megjelen]>*,[data-feltar],[data-feltar] img{opacity:1!important;transform:none!important;clip-path:none!important}</style></noscript>
   <script src="assets/js/main.js?v=6c88cd24" defer></script>
   <script src="assets/js/termekszuro.js?v=24204ea3" defer></script>
   <script src="assets/js/kereso.js?v=f780ba64" defer></script>
   <script src="assets/js/kosar.js?v=5553cc97" defer></script>
-  <script src="assets/js/termekek.js?v=9c1d2721" defer></script>
+  <script src="assets/js/termekek.js?v=399f857d" defer></script>
   <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -297,6 +297,15 @@
             <input type="search" id="termek-kereso" name="kereses"
                    placeholder="Terméknév, cikkszám vagy vonalkód&hellip;"
                    autocomplete="off" enterkeyhint="search">
+          </div>
+
+          <!-- Mobilon (768 px alatt) a 18 csoport egy natív legördülőben, egyben látható;
+               szélesebben a pillsor. A JS tölti fel mindkettőt ugyanabból az adatból. -->
+          <div class="csoport-valaszto">
+            <label class="csoport-valaszto__felirat" for="termek-csoport-valaszto">Termékcsoport</label>
+            <select id="termek-csoport-valaszto">
+              <option value="">Összes termék</option>
+            </select>
           </div>
 
           <div class="csoportsav-burok">

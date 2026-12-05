@@ -25,6 +25,7 @@
   var el = {
     kereso: document.getElementById('termek-kereso'),
     csoportok: document.getElementById('termek-csoportok'),
+    csoportValaszto: document.getElementById('termek-csoport-valaszto'),
     pillek: document.getElementById('termek-pillek'),
     csakFoto: document.getElementById('csak-foto'),
     talalat: document.getElementById('termek-talalat'),
@@ -126,6 +127,18 @@
         esc(cs.cim) + '<span>' + db[cs.e] + '</span></button>';
     });
     el.csoportok.innerHTML = html;
+
+    /* Mobilos legördülő ugyanazokból a csoportokból, darabszámmal. */
+    if (el.csoportValaszto) {
+      var opciok = '<option value="">Összes termék (' + osszes.length + ')</option>';
+      T.CSOPORTOK.forEach(function (cs) {
+        if (!db[cs.e]) return;
+        opciok += '<option value="' + cs.e + '">' + esc(cs.cim) + ' (' + db[cs.e] + ')</option>';
+      });
+      el.csoportValaszto.innerHTML = opciok;
+      el.csoportValaszto.value = aktivCsoport;
+      el.csoportValaszto.addEventListener('change', function () { csoportValaszt(el.csoportValaszto.value); });
+    }
     el.csoportok.addEventListener('click', function (e) {
       var b = e.target.closest('[data-csoport]');
       if (!b) return;
@@ -135,6 +148,7 @@
 
   function csoportValaszt(e) {
     aktivCsoport = e || '';
+    if (el.csoportValaszto) el.csoportValaszto.value = aktivCsoport;
     if (el.csoportok) {
       Array.prototype.forEach.call(el.csoportok.querySelectorAll('[data-csoport]'), function (b) {
         var aktiv = b.getAttribute('data-csoport') === aktivCsoport;
@@ -158,7 +172,7 @@
     var kep = t.k
       ? '<img src="' + kepUt(t, false, 0) + '"' +
         ' srcset="' + kepUt(t, false, 0) + ' 480w, ' + kepUt(t, true, 0) + ' 1000w"' +
-        ' sizes="(min-width: 1100px) 300px, (min-width: 640px) 33vw, 50vw"' +
+        ' sizes="(min-width: 1100px) 300px, (min-width: 640px) 33vw, 104px"' +
         ' alt="' + esc(t.n) + ' — termékfotó" loading="lazy" decoding="async"' +
         ' width="480" height="360">'
       : '<span class="termek__nincskep">Nincs termékfotó</span>';
