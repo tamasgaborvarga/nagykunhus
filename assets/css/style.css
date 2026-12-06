@@ -1132,8 +1132,8 @@ table.adattabla td a:hover { color: var(--bordo); }
   .tortenet__racs { gap: var(--sp-8); }
   /* A képes tételeknél a szöveg balra, a kép jobbra kerül. */
   .idovonal__torzs:has(.idovonal__kep) {
-    display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 26rem);
-    column-gap: clamp(2rem, 5vw, 5rem); align-items: start;
+    display: grid; grid-template-columns: minmax(0, 34rem) minmax(0, 20rem);
+    column-gap: clamp(2rem, 4vw, 4rem); align-items: start;
   }
   .idovonal__torzs:has(.idovonal__kep) > :not(.idovonal__kep) { grid-column: 1; }
   .idovonal__torzs:has(.idovonal__kep) > .idovonal__kep { grid-column: 2; grid-row: 1 / span 6; margin-top: 0; max-width: none; }
@@ -1169,7 +1169,7 @@ table.adattabla td a:hover { color: var(--bordo); }
 .idovonal__ev {
   margin: 0 0 var(--sp-2);
   font-family: var(--f-cim); font-weight: 400;
-  font-size: clamp(2rem, 1.7rem + 1.2vw, 2.75rem); line-height: 1; letter-spacing: -.035em;
+  font-size: clamp(1.75rem, 1.5rem + .9vw, 2.25rem); line-height: 1; letter-spacing: -.035em;
   color: var(--bordo);
   font-variant-numeric: lining-nums;
 }
@@ -1186,12 +1186,12 @@ table.adattabla td a:hover { color: var(--bordo); }
 .idovonal__kep--oklevel img { aspect-ratio: auto; object-fit: contain; }
 
 /* Fő mérföldkő: nagy évszám, nagyobb cím, hosszabb levegő, felső hajszál. */
-.idovonal__elem--fo { padding-bottom: clamp(3rem, 2.2rem + 3.2vw, 5.5rem); }
+.idovonal__elem--fo { padding-bottom: clamp(2.25rem, 1.8rem + 2vw, 3.5rem); }
 .idovonal__elem--fo::before { width: 18px; height: 18px; left: calc(-1 * var(--utca) - 1px); top: 1.15rem; border-width: 3px; }
-.idovonal__elem--fo .idovonal__ev { font-size: clamp(3.25rem, 2.2rem + 4.4vw, 5.75rem); margin-bottom: var(--sp-3); }
+.idovonal__elem--fo .idovonal__ev { font-size: clamp(2.75rem, 2.2rem + 2.2vw, 4rem); margin-bottom: var(--sp-2); }
 .idovonal__elem--fo .idovonal__jelzo { color: var(--bordo); }
-.idovonal__elem--fo h3 { font-size: clamp(1.5rem, 1.2rem + 1.2vw, 2.25rem); line-height: 1.15; letter-spacing: -.02em; }
-.idovonal__elem--fo .idovonal__torzs > p:not(.idovonal__jelzo) { font-size: var(--fs-lead); max-width: 34rem; }
+.idovonal__elem--fo h3 { font-size: clamp(1.375rem, 1.15rem + .8vw, 1.75rem); line-height: 1.15; letter-spacing: -.02em; }
+.idovonal__elem--fo .idovonal__torzs > p:not(.idovonal__jelzo) { font-size: 1rem; max-width: 34rem; }
 .idovonal__elem--fo .idovonal__kep { max-width: 560px; }
 
 /* Másodlagos tétel: egy sorban az évszám és a szöveg, visszafogott színnel. */
