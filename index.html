@@ -24,7 +24,7 @@
   <link rel="preload" href="assets/fonts/ibm-plex-sans-400-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="assets/fonts/source-serif-4-400-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="assets/fonts/fonts.css">
-  <link rel="stylesheet" href="assets/css/style.css?v=92f522f0">
+  <link rel="stylesheet" href="assets/css/style.css?v=90272da3">
   <noscript><style>[data-megjelen],[data-megjelen]>*,[data-feltar],[data-feltar] img{opacity:1!important;transform:none!important;clip-path:none!important}</style></noscript>
   <script src="assets/js/main.js?v=6c88cd24" defer></script>
   <script src="assets/js/termekszuro.js?v=24204ea3" defer></script>
@@ -326,11 +326,11 @@
 
       <div class="hero__szoveg">
         <div class="hero__belso">
-          <p class="cimke hero__cimke">Kunhegyes &middot; 1992 óta</p>
-          <h1 id="hero-cim" class="hero__cim">Sajátos hazai ízek.</h1>
+          <p class="cimke hero__cimke">Nagykun-Hús Kft. &middot; Kunhegyes</p>
+          <h1 id="hero-cim" class="hero__cim">Három évtizede <span>a&nbsp;Nagykunság&nbsp;íze.</span></h1>
           <p class="hero__alcim">
-            Sertésvágás, darabolás és húskészítmény-gyártás saját üzemünkben,
-            a&nbsp;Nagykunságban.
+            Sertésvágás, darabolás és húskészítmény-gyártás saját üzemünkben, Kunhegyesen
+            &mdash; 1992 óta, belföldre és három exportpiacra.
           </p>
           <div class="gomb-sor hero__gombok">
             <a class="gomb gomb--vilagos gomb--nagy" href="termekek.html">Termékek megtekintése<svg class="ikon" aria-hidden="true"><use href="#i-nyil-jobbra"/></svg></a>
@@ -343,9 +343,11 @@
     <section class="tenysav" aria-label="Számokban">
       <div class="hataroló">
         <dl data-megjelen>
-          <div><dt>Alapítás</dt><dd>1992</dd></div>
-          <div><dt>Termék a kínálatban</dt><dd><span data-szamlalo="422">422</span></dd></div>
-          <div><dt>Exportpiac</dt><dd class="tenysav__export"><span class="orszag"><svg class="zaszlo" role="img" aria-label="Románia"><use href="#z-ro"/></svg>RO</span><span class="orszag"><svg class="zaszlo" role="img" aria-label="Szlovákia"><use href="#z-sk"/></svg>SK</span><span class="orszag"><svg class="zaszlo" role="img" aria-label="Hollandia"><use href="#z-nl"/></svg>NL</span></dd></div>
+          <div><dt>Termék a kínálatban</dt><dd>422</dd><dd class="tenysav__megj">tétel, kereshető listában</dd></div>
+          <div><dt>Termékcsoport</dt><dd>18</dd><dd class="tenysav__megj">a vörösárutól a füstölt sonkáig</dd></div>
+          <div><dt>Exportpiac</dt><dd class="tenysav__export"><span class="orszag"><svg class="zaszlo" role="img" aria-label="Románia"><use href="#z-ro"/></svg>RO</span><span class="orszag"><svg class="zaszlo" role="img" aria-label="Szlovákia"><use href="#z-sk"/></svg>SK</span><span class="orszag"><svg class="zaszlo" role="img" aria-label="Hollandia"><use href="#z-nl"/></svg>NL</span></dd><dd class="tenysav__megj">Románia, Szlovákia, Hollandia</dd></div>
+          <div><dt>Új üzemrész</dt><dd>1064&nbsp;m²</dd><dd class="tenysav__megj">a 2022-ben befejezett fejlesztésből</dd></div>
+          <div><dt>EU-s minősítés</dt><dd class="tenysav__kod">HU 452 EK</dd><dd class="tenysav__megj">az üzem EU-s minősítési száma</dd></div>
         </dl>
       </div>
     </section>
@@ -456,8 +458,10 @@
       <div class="hataroló">
         <div class="zaszlo__racs">
           <figure class="zaszlo__kep" data-feltar>
-            <img src="assets/img/termekek/05006.jpg"
-                 alt="Méteres paprikás vastag kolbász felszeletelve, kenyérrel és friss zöldségekkel"
+            <img src="assets/img/v2/hero-meteres-1000.jpg"
+                 srcset="assets/img/v2/hero-meteres-640.jpg 640w, assets/img/v2/hero-meteres-1000.jpg 1000w"
+                 sizes="(min-width: 900px) 40vw, 100vw"
+                 alt="Méteres paprikás vastag kolbász szeletelve, rusztikus fa asztalon"
                  width="1000" height="1498" loading="lazy" decoding="async">
           </figure>
 
@@ -509,79 +513,93 @@
             <a class="nyil-link" href="bemutatkozas.html">A teljes bemutatkozás<svg class="ikon" aria-hidden="true"><use href="#i-nyil-jobbra"/></svg></a>
           </div>
           <ol class="idovonal" data-idovonal>
-          <li class="idovonal__elem" data-idopont>
+          <li class="idovonal__elem idovonal__elem--fo" data-idopont>
             <p class="idovonal__ev">1992</p>
             <div class="idovonal__torzs">
+              <p class="idovonal__jelzo">Alapítás</p>
               <h3>Megalakul a Nagykun-Hús</h3>
               <p>Kunhegyesen indul a munka: sertésvágás, bontás, darabolás és töltelékes húskészítmény-gyártás.</p>
             </div>
           </li>
-          <li class="idovonal__elem" data-idopont>
+          <li class="idovonal__elem idovonal__elem--kis" data-idopont>
             <p class="idovonal__ev">2000</p>
             <div class="idovonal__torzs">
               <h3>Saját szakemberképzés</h3>
               <p>A Nagy László Szakközépiskolával közösen elindítjuk a húsfeldolgozó szakmunkások önálló képzését.</p>
             </div>
           </li>
-          <li class="idovonal__elem" data-idopont>
+          <li class="idovonal__elem idovonal__elem--kozep" data-idopont>
             <p class="idovonal__ev">2002 · 2006</p>
             <div class="idovonal__torzs">
+              <p class="idovonal__jelzo">Elismerés</p>
               <h3>Kétszer Kiváló Gyakorlati Képzőhely</h3>
               <p>A címet és a díjat a JNSZ Megyei Kereskedelmi és Iparkamarától kaptuk.</p>
             <figure class="idovonal__kep idovonal__kep--oklevel" data-feltar><img src="assets/img/dijak/g.jpg" alt="Kiváló Gyakorlati Képzőhely díj, 2006 — oklevélfotó" width="800" height="1067" loading="lazy" decoding="async"></figure>
             </div>
           </li>
-          <li class="idovonal__elem" data-idopont>
+          <li class="idovonal__elem idovonal__elem--kis" data-idopont>
             <p class="idovonal__ev">2004</p>
             <div class="idovonal__torzs">
               <h3>Határon túl is</h3>
               <p>Az uniós csatlakozás óta termékeink határon kívül is megtalálták vevőkörüket.</p>
             </div>
           </li>
-          <li class="idovonal__elem" data-idopont>
+          <li class="idovonal__elem idovonal__elem--fo" data-idopont>
             <p class="idovonal__ev">2008</p>
             <div class="idovonal__torzs">
+              <p class="idovonal__jelzo">Díj</p>
               <h3>Az év vállalkozása</h3>
               <p>„2008. Év Vállalkozása” díj a megyei iparkamarától, és Jász-Nagykun-Szolnok Megyei Gazdasági Díj.</p>
+              <a class="nyil-link idovonal__link" href="#elismeresek">Az oklevél és a díj<svg class="ikon" aria-hidden="true"><use href="#i-nyil-jobbra"/></svg></a>
             </div>
           </li>
-          <li class="idovonal__elem" data-idopont>
+          <li class="idovonal__elem idovonal__elem--fo" data-idopont>
             <p class="idovonal__ev">2012</p>
             <div class="idovonal__torzs">
+              <p class="idovonal__jelzo">Díj</p>
               <h3>Innovációs Díj a Méteres kolbászért</h3>
               <p>A Méteres paprikás vastag kolbász fejlesztéséért az MTA Debreceni Akadémiai Bizottságától és a megyei iparkamarától.</p>
+              <a class="nyil-link idovonal__link" href="#elismeresek">Az oklevél és a díj<svg class="ikon" aria-hidden="true"><use href="#i-nyil-jobbra"/></svg></a>
             </div>
           </li>
-          <li class="idovonal__elem" data-idopont>
+          <li class="idovonal__elem idovonal__elem--fo" data-idopont>
             <p class="idovonal__ev">2014</p>
             <div class="idovonal__torzs">
+              <p class="idovonal__jelzo">Díj</p>
               <h3>Magyar Agrárgazdasági Minőség Díj</h3>
               <p>Az elismerést Magyarország vidékfejlesztési minisztere adományozta.</p>
+              <a class="nyil-link idovonal__link" href="#elismeresek">A díj<svg class="ikon" aria-hidden="true"><use href="#i-nyil-jobbra"/></svg></a>
             </div>
           </li>
-          <li class="idovonal__elem" data-idopont>
+          <li class="idovonal__elem idovonal__elem--kozep" data-idopont>
             <p class="idovonal__ev">2021</p>
             <div class="idovonal__torzs">
+              <p class="idovonal__jelzo">Fejlesztés</p>
               <h3>Megújul a kiszolgáló épület</h3>
               <p>Energetikai felújítás a GINOP-4.1.4 program támogatásával.</p>
             <figure class="idovonal__kep" data-feltar><img src="assets/dok/palyazat/p1.jpg" alt="A felújított kiszolgáló épület belső tere" width="1100" height="1467" loading="lazy" decoding="async"></figure>
             </div>
           </li>
-          <li class="idovonal__elem" data-idopont>
+          <li class="idovonal__elem idovonal__elem--fo" data-idopont>
             <p class="idovonal__ev">2022</p>
             <div class="idovonal__torzs">
+              <p class="idovonal__jelzo">Beruházás</p>
               <h3>1064 m² új üzemrész</h3>
               <p>Befejeződik a komplex üzemfejlesztés (GINOP-1.2.12), 483,5 millió forint támogatással.</p>
+              <a class="nyil-link idovonal__link" href="palyazatok.html#komplex-beruhazas">A beruházás részletei<svg class="ikon" aria-hidden="true"><use href="#i-nyil-jobbra"/></svg></a>
+            <figure class="idovonal__kep" data-feltar><img src="assets/img/uzem/uzemfent3.jpg" alt="A telephely és az új üzemrész madártávlatból, előtérben egy szállítójárművel" width="1365" height="1024" loading="lazy" decoding="async"></figure>
             </div>
           </li>
-          <li class="idovonal__elem" data-idopont>
+          <li class="idovonal__elem idovonal__elem--fo" data-idopont>
             <p class="idovonal__ev">2023 · 2024</p>
             <div class="idovonal__torzs">
+              <p class="idovonal__jelzo">Termékfejlesztés</p>
               <h3>Értéktár és hipoallergén termékcsalád</h3>
               <p>A Méteres paprikás vastagkolbász a vármegyei értéktárba kerül; a Szegedi Tudományegyetemmel kilenc elemből álló hipoallergén termékcsaládot fejlesztünk ki.</p>
+              <a class="nyil-link idovonal__link" href="palyazatok.html#hypoallergen">A fejlesztés részletei<svg class="ikon" aria-hidden="true"><use href="#i-nyil-jobbra"/></svg></a>
             </div>
           </li>
-          <li class="idovonal__elem" data-idopont>
+          <li class="idovonal__elem idovonal__elem--kozep" data-idopont>
             <p class="idovonal__ev">Ma</p>
             <div class="idovonal__torzs">
               <h3>422 tétel, három exportpiac</h3>
@@ -594,46 +612,58 @@
       </div>
     </section>
 
-    <section class="szekcio szekcio--sotet szekcio--nagy hatter" aria-labelledby="hatter-cim">
+    <section class="szekcio szekcio--sotet szekcio--nagy hatter" id="uzem" aria-labelledby="hatter-cim">
       <div class="hataroló">
-        <div class="szekcio-fej szekcio-fej--sor" data-megjelen>
-          <div>
+        <div class="uzem__fej" data-megjelen>
+          <div class="uzem__cim">
             <h2 id="hatter-cim" class="cim-nagy">Ahol a termékeink készülnek.</h2>
+            <p>
+              Vágás, darabolás, gyártás és kiszállítás Kunhegyesről. Az üzemben
+              a HACCP rendszert a vágástól a zsírgyártásig minden folyamatra bevezettük.
+            </p>
           </div>
-          <p class="szekcio-fej__oldal">
-            Vágás, darabolás, gyártás és kiszállítás Kunhegyesről. Az üzemben
-            a HACCP rendszert a vágástól a zsírgyártásig minden folyamatra bevezettük.
-          </p>
+          <div class="uzem__szam">
+            <p class="uzem__nagyszam">1064&nbsp;m²</p>
+            <p>
+              új üzemrész a 2022-ben befejezett komplex üzemfejlesztésből (GINOP-1.2.12),
+              483,5 millió forint vissza nem térítendő támogatással.
+            </p>
+          </div>
         </div>
 
         <div class="filmgaleria">
           <figure class="filmgaleria__elem filmgaleria__elem--fo" data-feltar>
             <img src="assets/img/uzem/uzemfent.jpg" alt="Az üzem épületegyüttese és a telephely parkja madártávlatból"
                  width="1406" height="1024" loading="lazy" decoding="async">
-            <figcaption>A kunhegyesi telephely madártávlatból</figcaption>
+            <figcaption><span>Telephely</span>A kunhegyesi telephely madártávlatból</figcaption>
           </figure>
           <figure class="filmgaleria__elem" data-feltar>
             <img src="assets/img/v2/haz-folyoso.jpg" alt="Az üzem belső folyosója, csempézett falakkal és fém ajtókkal"
                  width="756" height="768" loading="lazy" decoding="async">
-            <figcaption>Az üzem belső folyosója</figcaption>
+            <figcaption><span>Üzemi környezet</span>Az üzem belső folyosója</figcaption>
           </figure>
           <figure class="filmgaleria__elem" data-feltar>
             <img src="assets/img/v2/haz-napkollektor.jpg" alt="Napkollektorok a csarnok tetején"
                  width="1024" height="430" loading="lazy" decoding="async">
-            <figcaption>A meleg vizet napkollektor állítja elő</figcaption>
+            <figcaption><span>Energia</span>A meleg vizet napkollektor állítja elő</figcaption>
           </figure>
-          <figure class="filmgaleria__elem filmgaleria__elem--szeles" data-feltar>
+          <figure class="filmgaleria__elem" data-feltar>
             <img src="assets/img/uzem/uzemfent2.jpg" alt="Tehergépjármű a telephely belső útján, madártávlatból"
                  width="1366" height="1024" loading="lazy" decoding="async">
-            <figcaption>Belföldi kiszolgálás túrajárat-optimalizálással, naponta akár több száz címre</figcaption>
+            <figcaption><span>Logisztika</span>Belföldi kiszolgálás</figcaption>
+          </figure>
+          <figure class="filmgaleria__elem" data-feltar>
+            <img src="assets/img/uzem/u11.jpg" alt="Két rakodókapu az üzem falán"
+                 width="800" height="600" loading="lazy" decoding="async">
+            <figcaption><span>Infrastruktúra</span>Rakodókapuk</figcaption>
           </figure>
         </div>
 
         <dl class="tenyracs" data-megjelen>
-          <div><dt>EU-s minősítés</dt><dd>HU 452 EK</dd></div>
-          <div><dt>Új üzemrész, 2022</dt><dd>1064 m²</dd></div>
           <div><dt>Értékesítés</dt><dd>50% készítmény, 50% tőkehús</dd></div>
-          <div><dt>Fűtés</dt><dd>Bálás kazán, saját földterületről</dd></div>
+          <div><dt>Fűtés</dt><dd>Bálás kazán, a bálák saját földterületről</dd></div>
+          <div><dt>Meleg víz</dt><dd>Napkollektorral, mosáshoz és tisztításhoz</dd></div>
+          <div><dt>Szállítás</dt><dd>Gépi túrajárat-optimalizáló, naponta akár több száz címre</dd></div>
         </dl>
         <div class="gomb-sor">
           <a class="gomb gomb--korvonal-vilagos" href="galeria.html">Galéria<svg class="ikon" aria-hidden="true"><use href="#i-nyil-jobbra"/></svg></a>
@@ -641,11 +671,72 @@
       </div>
     </section>
 
-    <section class="szekcio szekcio--nagy minoseg" aria-labelledby="minoseg-cim">
+    <section class="szekcio szekcio--csont szekcio--nagy" id="elismeresek" aria-labelledby="elismeresek-cim">
+      <div class="hataroló">
+        <div class="szekcio-fej szekcio-fej--sor" data-megjelen>
+          <div>
+            <h2 id="elismeresek-cim" class="cim-nagy">Elismerések.</h2>
+          </div>
+          <p class="szekcio-fej__oldal">
+            Szakmai díjaink és címeink az adományozó és az évszám megjelölésével;
+            az okleveleket a galériában nagyban is megnézheti.
+          </p>
+        </div>
+
+        <ul class="dijak" data-megjelen>
+          <li class="dij dij--jel">
+            <span class="dij__kep"><img src="assets/img/brand/magyartermeknagydij.png" alt="A Magyar Termék Nagydíj emblémája"
+                 width="187" height="186" loading="lazy" decoding="async"></span>
+            <p class="dij__ev">Nagydíjas termék</p>
+            <h3>Magyar Termék Nagydíj</h3>
+            <p class="dij__adomanyozo">Méteres paprikás vastagkolbászunk Magyar Termék Nagydíjas termék.</p>
+          </li>
+          <li class="dij">
+            <span class="dij__kep"><img src="assets/img/dijak/f.jpg" alt="„Kiváló Gyakorlati Képzőhely” cím oklevele, 2002"
+                 width="698" height="922" loading="lazy" decoding="async"></span>
+            <p class="dij__ev">2002 · 2006</p>
+            <h3>Kiváló Gyakorlati Képzőhely</h3>
+            <p class="dij__adomanyozo">Cím (2002) és díj (2006), JNSZ Megyei Kereskedelmi és Iparkamara.</p>
+          </li>
+          <li class="dij">
+            <span class="dij__kep"><img src="assets/img/dijak/c.jpg" alt="Az „Év Vállalkozása 2008” díj üvegplakettje"
+                 width="296" height="480" loading="lazy" decoding="async"></span>
+            <p class="dij__ev">2008</p>
+            <h3>„2008. Év Vállalkozása” díj</h3>
+            <p class="dij__adomanyozo">JNSZ Megyei Kereskedelmi és Iparkamara.</p>
+          </li>
+          <li class="dij">
+            <span class="dij__kep"><img src="assets/img/dijak/a1.jpg" alt="Az Innovációs Díj tárgya"
+                 width="359" height="480" loading="lazy" decoding="async"></span>
+            <p class="dij__ev">2012</p>
+            <h3>Innovációs Díj</h3>
+            <p class="dij__adomanyozo">A Méteres paprikás vastag kolbász termékfejlesztéséért. MTA Debreceni Akadémiai Bizottsága és a JNSZ Megyei Kereskedelmi és Iparkamara.</p>
+          </li>
+          <li class="dij">
+            <span class="dij__kep"><img src="assets/img/dijak/e.jpg" alt="Magyar Agrárgazdasági Minőség Díj, 2014 — plakett"
+                 width="600" height="792" loading="lazy" decoding="async"></span>
+            <p class="dij__ev">2014</p>
+            <h3>Magyar Agrárgazdasági Minőség Díj</h3>
+            <p class="dij__adomanyozo">Magyarország Vidékfejlesztési Minisztere.</p>
+          </li>
+        </ul>
+
+        <div class="dijak__tovabb" data-megjelen>
+          <p>
+            Ezen kívül: Jász-Nagykun-Szolnok Megyei Gazdasági Díj (2008) és a Jász-Nagykun-Szolnok
+            Vármegyei Értéktár „Nemzeti érték” besorolása (2023).
+          </p>
+          <a class="nyil-link" href="bemutatkozas.html#dijak">Az összes elismerés<svg class="ikon" aria-hidden="true"><use href="#i-nyil-jobbra"/></svg></a>
+          <a class="nyil-link" href="galeria.html#oklevelek">Oklevélfotók a galériában<svg class="ikon" aria-hidden="true"><use href="#i-nyil-jobbra"/></svg></a>
+        </div>
+      </div>
+    </section>
+
+    <section class="szekcio szekcio--nagy minoseg" id="fejlesztes" aria-labelledby="minoseg-cim">
       <div class="hataroló">
         <div class="minoseg__racs">
           <div class="minoseg__fej" data-megjelen>
-            <h2 id="minoseg-cim" class="cim-nagy">Termékszerkezet és minőség.</h2>
+            <h2 id="minoseg-cim" class="cim-nagy">Termékfejlesztés és szakértelem.</h2>
             <p>
               „Forgalmunk növekedésének sikerét a termékszerkezetben és a minőségben látjuk.
               Igyekszünk egyedi ízvilággal sajátos hazai ízeket kialakítani.”
@@ -657,28 +748,36 @@
           </div>
 
           <ol class="pillerek" data-megjelen>
+            <li class="pillerek__szam">
+              <p class="pillerek__nagy" aria-hidden="true">9</p>
+              <div>
+                <h3>Hipoallergén termékcsalád</h3>
+                <p>
+                  A Szegedi Tudományegyetemmel közösen, kecsketejből előállított tejpor
+                  felhasználásával kilenc elemből álló hipoallergén húskészítmény-családot
+                  és a hozzá tartozó gyártástechnológiát fejlesztettük ki.
+                </p>
+                <a class="nyil-link" href="palyazatok.html#hypoallergen">A fejlesztés részletei<svg class="ikon" aria-hidden="true"><use href="#i-nyil-jobbra"/></svg></a>
+              </div>
+            </li>
+            <li class="pillerek__szam">
+              <p class="pillerek__nagy" aria-hidden="true">14</p>
+              <div>
+                <h3>Fincsi: szója- és gluténmentes tételek</h3>
+                <p>
+                  A Fincsi termékvonal 25 tételéből 14 viseli a szója- és gluténmentes
+                  jelölést. Az összetevőket és az allergéneket minden termék
+                  specifikációja tartalmazza.
+                </p>
+                <a class="nyil-link" href="termekek.html?q=Fincsi">Fincsi termékek<svg class="ikon" aria-hidden="true"><use href="#i-nyil-jobbra"/></svg></a>
+              </div>
+            </li>
             <li>
               <h3>Élelmiszerbiztonság</h3>
               <p>
                 HACCP rendszer a sertésvágás, a csontozás, a húskészítmény- és az étkezési
                 sertészsír-gyártás folyamataira. EU-s minősítésünk: HU 452 EK.
               </p>
-            </li>
-            <li>
-              <h3>Elismert termékek</h3>
-              <p>
-                Magyar Termék Nagydíj, Innovációs Díj (2012), Magyar Agrárgazdasági
-                Minőség Díj (2014).
-              </p>
-              <a class="nyil-link" href="bemutatkozas.html#dijak">Díjak és minősítések<svg class="ikon" aria-hidden="true"><use href="#i-nyil-jobbra"/></svg></a>
-            </li>
-            <li>
-              <h3>Fejlesztés</h3>
-              <p>
-                Kilenc elemből álló hipoallergén termékcsalád a Szegedi Tudományegyetemmel,
-                és Fincsi termékvonalunk: 14 szója- és gluténmentes tétel.
-              </p>
-              <a class="nyil-link" href="termekek.html?q=Fincsi">Fincsi termékek<svg class="ikon" aria-hidden="true"><use href="#i-nyil-jobbra"/></svg></a>
             </li>
             <li>
               <h3>Szakemberképzés</h3>
@@ -693,7 +792,7 @@
       </div>
     </section>
 
-    <section class="szekcio szekcio--csont szekcio--nagy" id="aktualis" aria-labelledby="aktualis-cim">
+<section class="szekcio szekcio--csont szekcio--nagy" id="aktualis" aria-labelledby="aktualis-cim">
       <div class="hataroló">
         <div class="szekcio-fej szekcio-fej--sor" data-megjelen>
           <div>
@@ -702,64 +801,78 @@
           <a class="nyil-link" href="palyazatok.html">Pályázataink<svg class="ikon" aria-hidden="true"><use href="#i-nyil-jobbra"/></svg></a>
         </div>
 
-        <div class="hirek" data-megjelen>
-          <article class="hir">
-            <a href="dokumentumok.html">
-              <span class="hir__kep"><img src="assets/img/v2/haz-napkollektor.jpg" alt="" width="1024" height="430" loading="lazy" decoding="async"></span>
-              <span class="hir__torzs">
-                <time class="hir__datum" datetime="2026-05">2026. május</time>
-                <span class="hir__cim">Energetikai szakreferens jelentés, 2025</span>
-                <span class="hir__kivonat">Elkészült az üzem 2025-ös energetikai éves jelentése; a dokumentum teljes terjedelmében letölthető.</span>
-              </span>
-            </a>
-          </article>
-          <article class="hir">
-            <a href="palyazatok.html#hypoallergen">
-              <span class="hir__kep hir__kep--tabla"><img src="assets/dok/palyazat/palyazat.png" alt="" loading="lazy" decoding="async"></span>
-              <span class="hir__torzs">
-                <time class="hir__datum" datetime="2024-03-01">2024. március</time>
-                <span class="hir__cim">Elkészült a hipoallergén termékcsalád</span>
-                <span class="hir__kivonat">A Szegedi Tudományegyetemmel közösen kilenc elemből álló hipoallergén húskészítmény-családot és gyártástechnológiát fejlesztettünk ki.</span>
-              </span>
-            </a>
-          </article>
-          <article class="hir">
-            <a href="palyazatok.html#komplex-beruhazas">
-              <span class="hir__kep"><img src="assets/img/uzem/uzemfent3.jpg" alt="" width="1365" height="1024" loading="lazy" decoding="async"></span>
-              <span class="hir__torzs">
-                <time class="hir__datum" datetime="2022-10-30">2022. október</time>
-                <span class="hir__cim">1064 m²-rel bővült az üzem</span>
-                <span class="hir__kivonat">Befejeződött a GINOP-1.2.12 komplex beruházás: új üzemrész, 483,5 millió forint vissza nem térítendő támogatással.</span>
-              </span>
-            </a>
-          </article>
-        </div>
+        <ol class="hirek" data-megjelen>
+          <li class="hir">
+            <time class="hir__datum" datetime="2026-05">2026. május</time>
+            <div class="hir__torzs">
+              <h3 class="hir__cim">Energetikai szakreferens jelentés, 2025</h3>
+              <p class="hir__kivonat">Elkészült az üzem 2025-ös energetikai éves jelentése; a dokumentum teljes terjedelmében letölthető.</p>
+            </div>
+            <div class="hir__muvelet">
+              <a class="nyil-link hir__letoltes" href="assets/dok/energetika.pdf" target="_blank" rel="noopener" download><svg class="ikon" aria-hidden="true"><use href="#i-letoltes"/></svg>Letöltés <span class="hir__fajl">PDF, 625 KB</span></a>
+            </div>
+          </li>
+          <li class="hir">
+            <time class="hir__datum" datetime="2024-03-01">2024. március</time>
+            <div class="hir__torzs">
+              <h3 class="hir__cim">Elkészült a hipoallergén termékcsalád</h3>
+              <p class="hir__kivonat">A Szegedi Tudományegyetemmel közösen kilenc elemből álló hipoallergén húskészítmény-családot és gyártástechnológiát fejlesztettünk ki.</p>
+            </div>
+            <div class="hir__muvelet">
+              <a class="nyil-link" href="palyazatok.html#hypoallergen">A pályázat részletei<svg class="ikon" aria-hidden="true"><use href="#i-nyil-jobbra"/></svg></a>
+            </div>
+          </li>
+          <li class="hir">
+            <time class="hir__datum" datetime="2022-10-30">2022. október</time>
+            <div class="hir__torzs">
+              <h3 class="hir__cim">1064 m²-rel bővült az üzem</h3>
+              <p class="hir__kivonat">Befejeződött a GINOP-1.2.12 komplex beruházás: új üzemrész, 483,5 millió forint vissza nem térítendő támogatással.</p>
+            </div>
+            <div class="hir__muvelet">
+              <a class="nyil-link" href="palyazatok.html#komplex-beruhazas">A beruházás részletei<svg class="ikon" aria-hidden="true"><use href="#i-nyil-jobbra"/></svg></a>
+            </div>
+          </li>
+        </ol>
       </div>
     </section>
 
     <section class="zaro-cta" aria-labelledby="rendeles-cim">
       <div class="hataroló zaro-cta__racs">
         <div data-megjelen>
-          <h2 id="rendeles-cim" class="cim-nagy">Rendelését e&#8209;mailben várjuk.</h2>
+          <h2 id="rendeles-cim" class="cim-nagy">Ismerje meg termékeinket és kereskedelmi lehetőségeinket.</h2>
           <p>
             Megrendeléseiket kizárólag a <a href="mailto:rendeles@nagykunhus.hu">rendeles@nagykunhus.hu</a>
-            címre várjuk. A rendelési lap a kínálatunkból kész megrendelő-levelet állít össze;
-            az árakat a visszaigazolással együtt küldjük.
+            címre várjuk; az árakat a visszaigazolással együtt küldjük.
           </p>
-          <p class="zaro-cta__partner">
-            Viszonteladóként vagy nagykereskedelmi partnerként keresne minket?
-            <a class="nyil-link" href="kapcsolat.html#kereskedelem">Kereskedelmi kapcsolattartónk<svg class="ikon" aria-hidden="true"><use href="#i-nyil-jobbra"/></svg></a>
-          </p>
-        </div>
-        <div class="zaro-cta__kapcsolat" data-megjelen>
-          <p class="zaro-cta__cimke">Rendelésfelvétel</p>
-          <a class="zaro-cta__tel" href="tel:+3659326115">+36-59/326-115</a>
-          <a class="zaro-cta__tel" href="tel:+3659335027">+36-59/335-027</a>
-          <div class="gomb-sor">
-            <a class="gomb gomb--vilagos" href="megrendeles.html"><svg class="ikon" aria-hidden="true"><use href="#i-lista"/></svg>Rendelési lap<span class="kosarszam" data-kosarszam hidden></span></a>
-            <a class="gomb gomb--korvonal-vilagos" href="kapcsolat.html">Kapcsolat</a>
+          <div class="zaro-cta__kapcsolat">
+            <p class="zaro-cta__cimke">Rendelésfelvétel</p>
+            <a class="zaro-cta__tel" href="tel:+3659326115">+36-59/326-115</a>
+            <a class="zaro-cta__tel" href="tel:+3659335027">+36-59/335-027</a>
           </div>
         </div>
+        <ul class="utak" data-megjelen>
+          <li>
+            <a href="termekek.html">
+              <span class="utak__cim">Termékkatalógus</span>
+              <span class="utak__leiras">422 tétel, kereshető listában; a fotós termékeknek saját adatlapja van.</span>
+              <svg class="ikon" aria-hidden="true"><use href="#i-nyil-jobbra"/></svg>
+            </a>
+          </li>
+          <li>
+            <a href="megrendeles.html">
+              <span class="utak__cim">Rendelési lap<span class="kosarszam" data-kosarszam hidden></span></span>
+              <span class="utak__leiras">A kínálatból kész megrendelő-levelet állít össze.</span>
+              <svg class="ikon" aria-hidden="true"><use href="#i-nyil-jobbra"/></svg>
+            </a>
+          </li>
+          <li>
+            <a href="kapcsolat.html#kereskedelem">
+              <span class="utak__cim">Kereskedelmi kapcsolat</span>
+              <span class="utak__leiras">Viszonteladóként vagy nagykereskedelmi partnerként keresne minket.</span>
+              <svg class="ikon" aria-hidden="true"><use href="#i-nyil-jobbra"/></svg>
+            </a>
+          </li>
+        </ul>
       </div>
     </section>
 
